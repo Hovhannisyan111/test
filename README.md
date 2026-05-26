@@ -11,8 +11,8 @@
 
 ```bash
 # Клонировать репозиторий
-git clone "my repo"
-cd "my repo"
+git clone https://github.com/Hovhannisyan111/test.git
+cd test
 
 # Запустить
 docker compose up -d --build
